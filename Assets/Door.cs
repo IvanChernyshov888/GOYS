@@ -13,7 +13,7 @@ public class Door : MonoBehaviour
     void Start()
     {
         
-        closedPos = door[].position;
+        closedPos = door[0].position;
         openPos = closedPos + Vector3.forward * offset;
     }
 
